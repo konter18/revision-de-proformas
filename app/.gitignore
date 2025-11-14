@@ -1,0 +1,23 @@
+# === Entornos ===
+.venv/
+venv/
+
+# === Editor / cache ===
+.vscode/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# === Configuración secreta ===
+.env
+.env.*        # .env.local, etc. (si quieres exceptuar .env.example, ver abajo)
+!/.env.example
+
+# === Bases de datos (todas) ===
+*.db
+*.sqlite
+*.sqlite3
+/geosort_control.db
+geosort_control.db
+# === Otros locales ===
+seed_local.py
